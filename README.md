@@ -10,7 +10,7 @@ Author: 芝士大嘴蛙
 
 ## Installation / 安装
 
-Download `ArieteC1-0.1.56-pack.zip` from [Releases](https://github.com/DDDDWWWWDZW/Ariete_C1_pso_mod_for_-GHPC-/releases) and extract both files directly into `<GHPC>/Bin/Mods/`.
+Download `ArieteC1-<version>-pack.zip` from [Releases](https://github.com/DDDDWWWWDZW/Ariete_C1_pso_mod_for_-GHPC-/releases) and extract both files directly into `<GHPC>/Bin/Mods/`.
 
 从 [Releases](https://github.com/DDDDWWWWDZW/Ariete_C1_pso_mod_for_-GHPC-/releases) 下载压缩包，将里面的两个文件直接解压到 GHPC 的 `Bin/Mods/` 目录。
 
